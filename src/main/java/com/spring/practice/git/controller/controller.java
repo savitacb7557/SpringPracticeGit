@@ -11,7 +11,7 @@ public class controller {
 	//(here it is http://localhost:41407/welcome then it will prints Welcome to RESTAPI Spring application without spring security 
 	
 	
-	@GetMapping("/")
+	@GetMapping("/hi")
 	public String sayWelcome() {
 		return "Welcome to basic spring application";
 	}
